@@ -1,0 +1,36 @@
+h1, h3, h5{
+    font-family: Montserrat, sans-serif;
+    color: #5c3c77;
+}
+
+*{
+    font-family: roboto, sans-serif;
+}
+
+nav{
+    background-color: grey;
+}
+
+.listlink{
+    list-style-type: none;
+
+
+}
+
+header{
+    background-image: url(https://picsum.photos/1900);
+    height: 1000px;
+    background-position: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.leggitutto{
+    background-color: #5c3c77;
+    color: white;
+}
+
+.leggitutto:hover{
+    background-color: yellow;
+    color: black;
+}
